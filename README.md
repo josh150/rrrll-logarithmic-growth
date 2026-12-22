@@ -1,5 +1,7 @@
 # Logarithmic displacement of the blank RRRLL ant
 
+[![Palomar](https://data.palomar-registry.org/badges/PALOMAR-2026-12-20-000166.svg)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000166)
+
 **Project direction and maintenance: Josh Miller · Wander** | [Mathematical argument](PROOF.md) | [Lean statement](Challenge.lean) | [Verification](#verification)
 
 How soon can an ant reach a distant site if every site tells it to turn right three times, then left twice, repeating forever? On a blank board, **the farthest distance reached grows at most logarithmically**. At least T/50 − 3 of the first T ticks have the original unit square on the ant’s right. Both bounds hold for every positive integer T.
